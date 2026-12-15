@@ -1,1 +1,1 @@
-Keep renderer attribution. Do not infer full cache size from KV heads.
+공식 revision을 고정하고 48개 헤더의 payload 합계와 인덱스를 대조했다. 혼합 정밀도이므로 일괄 양자화 버튼을 제거했다. KV 공유·압축 구조 때문에 단순 메모리 추정치를 제공하지 않는다. 원본 UI와 렌더러를 재사용했다.
