@@ -1,0 +1,3 @@
+- [x] Official headers collected and payload reconciled
+- [x] Browser smoke check
+- [ ] Pages publication
